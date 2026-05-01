@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dream Builder — Building Beyond Gravity</title>
+  <meta name="description" content="Dream Builder is a futuristic bricks construction company specializing in residential, commercial, and smart construction technology. We build dreams that defy limits." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <i class="fas fa-cubes"></i>
+        <span>Dream<span class="accent">Builder</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="hero">
+    <div class="floating-bricks" id="floatingBricks"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-label">Antigravity Construction</p>
+      <h1 class="hero-title">Building Beyond <span class="accent">Gravity</span></h1>
+      <p class="hero-subtitle">We construct dreams that defy limits.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary" id="btnViewProjects">View Projects</a>
+        <a href="#contact" class="btn btn-outline" id="btnGetQuote">Get a Quote</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Who We Are</p>
+        <h2 class="section-title">Engineering the <span class="accent">Future</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            At <strong>Dream Builder</strong>, we don't just construct buildings — we engineer the future.
+            Founded on the principles of innovation and uncompromising quality, our team pushes the
+            boundaries of what's structurally possible.
+          </p>
+          <p>
+            Every project begins with a strong foundation — not just in concrete, but in visionary
+            thinking. We combine cutting-edge technology with time-tested techniques to deliver
+            structures that stand as monuments to human ingenuity.
+          </p>
+          <p>
+            From concept to completion, we embrace a futuristic approach to construction, integrating
+            smart technologies and sustainable practices that set new industry benchmarks.
+          </p>
+        </div>
+        <div class="about-stats reveal">
+          <div class="stat-card glass-card">
+            <span class="stat-number" data-target="250">0</span>
+            <span class="stat-label">Projects Completed</span>
+          </div>
+          <div class="stat-card glass-card">
+            <span class="stat-number" data-target="120">0</span>
+            <span class="stat-label">Expert Engineers</span>
+          </div>
+          <div class="stat-card glass-card">
+            <span class="stat-number" data-target="15">0</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-card glass-card">
+            <span class="stat-number" data-target="98">0</span>
+            <span class="stat-label">% Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SERVICES ═══════════════ -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">What We Do</p>
+        <h2 class="section-title">Our <span class="accent">Services</span></h2>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card glass-card reveal" id="serviceResidential">
+          <div class="service-icon"><i class="fas fa-home"></i></div>
+          <h3>Residential Construction</h3>
+          <p>Crafting dream homes with precision engineering and modern aesthetics that redefine comfortable living.</p>
+        </div>
+
+        <div class="service-card glass-card reveal" id="serviceCommercial">
+          <div class="service-icon"><i class="fas fa-building"></i></div>
+          <h3>Commercial Buildings</h3>
+          <p>Designing and constructing commercial spaces that inspire productivity and embody corporate excellence.</p>
+        </div>
+
+        <div class="service-card glass-card reveal" id="serviceStructural">
+          <div class="service-icon"><i class="fas fa-drafting-compass"></i></div>
+          <h3>Structural Design</h3>
+          <p>Advanced structural engineering solutions that ensure safety, durability, and architectural brilliance.</p>
+        </div>
+
+        <div class="service-card glass-card reveal" id="serviceRenovation">
+          <div class="service-icon"><i class="fas fa-tools"></i></div>
+          <h3>Renovation & Remodeling</h3>
+          <p>Transforming existing spaces into modern masterpieces while preserving structural integrity.</p>
+        </div>
+
+        <div class="service-card glass-card reveal" id="serviceSmart">
+          <div class="service-icon"><i class="fas fa-microchip"></i></div>
+          <h3>Smart Construction Technology</h3>
+          <p>Integrating IoT, AI-driven monitoring, and automated systems into next-generation buildings.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROJECTS ═══════════════ -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Our Work</p>
+        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal" id="project1">
+          <div class="project-image" style="background: linear-gradient(135deg, #0d1b2a 0%, #1b263b 50%, #415a77 100%);">
+            <div class="project-icon"><i class="fas fa-city"></i></div>
+          </div>
+          <div class="project-info">
+            <h3>Skyline Tower</h3>
+            <p>42-story commercial complex</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal" id="project2">
+          <div class="project-image" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);">
+            <div class="project-icon"><i class="fas fa-home"></i></div>
+          </div>
+          <div class="project-info">
+            <h3>Nova Residences</h3>
+            <p>Luxury residential community</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal" id="project3">
+          <div class="project-image" style="background: linear-gradient(135deg, #0b0c10 0%, #1f2833 50%, #45a29e 100%);">
+            <div class="project-icon"><i class="fas fa-industry"></i></div>
+          </div>
+          <div class="project-info">
+            <h3>TechPark Hub</h3>
+            <p>Smart industrial campus</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal" id="project4">
+          <div class="project-image" style="background: linear-gradient(135deg, #2d00f7 0%, #6a00f4 50%, #8900f2 100%);">
+            <div class="project-icon"><i class="fas fa-bridge"></i></div>
+          </div>
+          <div class="project-info">
+            <h3>Horizon Bridge</h3>
+            <p>Architectural landmark bridge</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal" id="project5">
+          <div class="project-image" style="background: linear-gradient(135deg, #0a192f 0%, #172a45 50%, #303c55 100%);">
+            <div class="project-icon"><i class="fas fa-hospital"></i></div>
+          </div>
+          <div class="project-info">
+            <h3>MedCity Center</h3>
+            <p>State-of-the-art medical facility</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal" id="project6">
+          <div class="project-image" style="background: linear-gradient(135deg, #1c1c1c 0%, #2c3e50 50%, #3498db 100%);">
+            <div class="project-icon"><i class="fas fa-hotel"></i></div>
+          </div>
+          <div class="project-info">
+            <h3>Celestia Hotel</h3>
+            <p>5-star luxury resort</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ WHY CHOOSE US ═══════════════ -->
+  <section class="section why-us" id="why-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Our Advantages</p>
+        <h2 class="section-title">Why Choose <span class="accent">Us</span></h2>
+      </div>
+      <div class="why-grid">
+
+        <div class="why-card glass-card reveal" id="whyMaterials">
+          <div class="why-icon"><i class="fas fa-shield-halved"></i></div>
+          <h3>Strong Materials</h3>
+          <p>We source only premium-grade materials ensuring unmatched structural strength and longevity.</p>
+        </div>
+
+        <div class="why-card glass-card reveal" id="whyTechniques">
+          <div class="why-icon"><i class="fas fa-gear"></i></div>
+          <h3>Modern Techniques</h3>
+          <p>Leveraging the latest construction methodologies and BIM technology for flawless execution.</p>
+        </div>
+
+        <div class="why-card glass-card reveal" id="whyEngineers">
+          <div class="why-icon"><i class="fas fa-user-tie"></i></div>
+          <h3>Experienced Engineers</h3>
+          <p>Our team of 120+ certified engineers brings decades of combined expertise to every project.</p>
+        </div>
+
+        <div class="why-card glass-card reveal" id="whyDelivery">
+          <div class="why-icon"><i class="fas fa-clock"></i></div>
+          <h3>On-Time Delivery</h3>
+          <p>We pride ourselves on punctual project completion — 98% on-time delivery track record.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Get In Touch</p>
+        <h2 class="section-title">Contact <span class="accent">Us</span></h2>
+      </div>
+      <div class="contact-grid">
+
+        <form class="contact-form glass-card reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+            <span class="error-msg" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            <span class="error-msg" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+            <span class="error-msg" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit" id="btnSubmit">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loader"><i class="fas fa-circle-notch fa-spin"></i></span>
+            <span class="btn-success"><i class="fas fa-check"></i> Sent!</span>
+          </button>
+        </form>
+
+        <div class="contact-info reveal">
+          <div class="info-card glass-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Our Office</h4>
+              <p>42 Innovation Drive, Tech City, TC 10001</p>
+            </div>
+          </div>
+          <div class="info-card glass-card">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h4>Call Us</h4>
+              <p>+1 (555) 987-6543</p>
+            </div>
+          </div>
+          <div class="info-card glass-card">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email Us</h4>
+              <p>hello@dreambuilder.com</p>
+            </div>
+          </div>
+          <div class="info-card glass-card">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Mon — Fri: 9 AM – 6 PM</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <i class="fas fa-cubes"></i>
+            <span>Dream<span class="accent">Builder</span></span>
+          </a>
+          <p>Engineering the future, one structure at a time. We build beyond gravity.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook" id="socialFacebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter" id="socialTwitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram" id="socialInstagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn" id="socialLinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dream Builder. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════ CHATBOT WIDGET ═══════════════ -->
+  <div class="chatbot-widget" id="chatbotWidget">
+    <div class="chatbot-window" id="chatbotWindow">
+      <div class="chatbot-header">
+        <div class="chatbot-header-info">
+          <i class="fas fa-robot"></i>
+          <span>Dream Builder Assistant</span>
+        </div>
+        <button class="chatbot-close" id="chatbotClose" aria-label="Close chat">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <iframe
+        id="chatbotIframe"
+        src="https://www.chatbase.co/chatbot-iframe/lXWgSNX1TtNi4K6Q5W--O"
+        width="100%"
+        style="height: 100%; min-height: 500px; border: none;"
+        frameborder="0"
+      ></iframe>
+    </div>
+    <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open chat">
+      <span class="chatbot-toggle-icon-chat"><i class="fas fa-comments"></i></span>
+      <span class="chatbot-toggle-icon-close"><i class="fas fa-times"></i></span>
+      <span class="chatbot-pulse"></span>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
